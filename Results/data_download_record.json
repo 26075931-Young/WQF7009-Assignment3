@@ -1,0 +1,7 @@
+{
+  "access_date": "2026-11-24",
+  "source": "https://www.kaggle.com/api/v1/datasets/download/paultimothymooney/chest-xray-pneumonia",
+  "archive_bytes": 2463365435,
+  "canonical_image_count": 5856,
+  "weight_url": "https://download.pytorch.org/models/vgg16-397923af.pth"
+}

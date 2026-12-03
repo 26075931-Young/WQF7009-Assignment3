@@ -1,0 +1,51 @@
+{
+  "source_counts": {
+    "test": {
+      "0": 234,
+      "1": 390
+    },
+    "train": {
+      "0": 1341,
+      "1": 3875
+    },
+    "val": {
+      "0": 8,
+      "1": 8
+    }
+  },
+  "raw_images": 5856,
+  "unreadable": [],
+  "exclusion_reasons": {
+    "inferred_patient_overlap_with_test": 457,
+    "duplicate_within_development": 22,
+    "duplicate_within_test": 6
+  },
+  "final_counts": {
+    "test": {
+      "0": 231,
+      "1": 387
+    },
+    "train": {
+      "0": 1079,
+      "1": 2736
+    },
+    "validation": {
+      "0": 269,
+      "1": 669
+    }
+  },
+  "final_unique_images": 5371,
+  "seed": 2026,
+  "patient_key_rule": "personN across pneumonia suffixes; IM-N or NORMAL2-IM-N for normal images; inferred from filenames, not verified clinical IDs",
+  "unparsed_patient_keys": 0,
+  "original_size_range": {
+    "width": [
+      384,
+      2916
+    ],
+    "height": [
+      127,
+      2713
+    ]
+  }
+}

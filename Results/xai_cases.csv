@@ -1,0 +1,5 @@
+path,image_id,label,source_split,patient_key,pixel_sha256,width,height,split,p_pneumonia,predicted,outcome,case_id
+data/test/NORMAL/IM-0003-0001.jpeg,IM-0003-0001.jpeg,0,test,normal_IM-0003,13ef0dd9a8684d12e902904f86c04cc86ba0d4d45d025b50409b105a4cb13dec,2111,1509,test,0.47269377,0,TN,C1
+data/test/PNEUMONIA/person100_bacteria_475.jpeg,person100_bacteria_475.jpeg,1,test,pneumonia_person100,f883f325999f0b4ec7d9d354c0d09916deef4edba690b18bbf2077011b0d4a76,1106,762,test,0.99624485,1,TP,C2
+data/test/NORMAL/IM-0001-0001.jpeg,IM-0001-0001.jpeg,0,test,normal_IM-0001,2a761c2e99b8ad3a5c8ed2b1cd5c937424c09992c89453462bb0e93368f3820a,1857,1317,test,0.9432507,1,FP,C3
+data/test/PNEUMONIA/person138_bacteria_658.jpeg,person138_bacteria_658.jpeg,1,test,pneumonia_person138,4e32bcd2e8402de8177092444ea84ffb0732e95fc50bd59b2a41c24dbf0775b6,1200,944,test,0.2266404,0,FN,C4

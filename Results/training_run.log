@@ -1,0 +1,42 @@
+small_cnn epoch 1 loss 0.6943 val F1 0.0 elapsed 16
+small_cnn epoch 2 loss 0.6912 val F1 0.4156 elapsed 30
+small_cnn epoch 3 loss 0.5993 val F1 0.8737 elapsed 44
+small_cnn epoch 4 loss 0.4309 val F1 0.8332 elapsed 57
+small_cnn epoch 5 loss 0.37 val F1 0.8985 elapsed 69
+small_cnn epoch 6 loss 0.3256 val F1 0.9066 elapsed 81
+small_cnn epoch 7 loss 0.2787 val F1 0.9186 elapsed 92
+small_cnn epoch 8 loss 0.2155 val F1 0.9485 elapsed 104
+small_cnn epoch 9 loss 0.1934 val F1 0.9482 elapsed 116
+small_cnn epoch 10 loss 0.1696 val F1 0.959 elapsed 127
+small_cnn epoch 11 loss 0.1576 val F1 0.9557 elapsed 140
+small_cnn epoch 12 loss 0.1257 val F1 0.9489 elapsed 151
+small_cnn epoch 13 loss 0.1113 val F1 0.9512 elapsed 163
+small_cnn epoch 14 loss 0.109 val F1 0.966 elapsed 175
+small_cnn epoch 15 loss 0.099 val F1 0.9637 elapsed 187
+small_cnn epoch 16 loss 0.0911 val F1 0.9583 elapsed 198
+small_cnn epoch 17 loss 0.0895 val F1 0.9639 elapsed 210
+small_cnn epoch 18 loss 0.0763 val F1 0.9706 elapsed 223
+small_cnn epoch 19 loss 0.0756 val F1 0.9593 elapsed 235
+small_cnn epoch 20 loss 0.0709 val F1 0.9723 elapsed 245
+VGG features train 32 / 3815 elapsed 1
+VGG features train 672 / 3815 elapsed 88
+VGG features train 1312 / 3815 elapsed 186
+VGG features train 1952 / 3815 elapsed 285
+VGG features train 2592 / 3815 elapsed 385
+VGG features train 3232 / 3815 elapsed 484
+VGG features validation 32 / 938 elapsed 560
+VGG features validation 672 / 938 elapsed 579
+VGG features test 32 / 618 elapsed 587
+vgg16_transfer epoch 1 loss 0.2187 val F1 0.9566 elapsed 0
+vgg16_transfer epoch 2 loss 0.0954 val F1 0.9767 elapsed 0
+vgg16_transfer epoch 3 loss 0.0708 val F1 0.9828 elapsed 0
+vgg16_transfer epoch 4 loss 0.0573 val F1 0.9777 elapsed 0
+vgg16_transfer epoch 5 loss 0.044 val F1 0.9826 elapsed 0
+vgg16_transfer epoch 6 loss 0.0375 val F1 0.9735 elapsed 0
+vgg16_transfer epoch 7 loss 0.0376 val F1 0.9772 elapsed 0
+vgg16_transfer epoch 8 loss 0.031 val F1 0.9828 elapsed 0
+         model  precision   recall       f1  macro_f1  accuracy      auc  tn  fp  fn  tp   n  validation_f1
+Pixel logistic   0.739726 0.976744 0.841871  0.710876  0.770227 0.893207  98 133   9 378 618       0.960120
+     Small CNN   0.781186 0.987080 0.872146  0.780518  0.818770 0.914511 124 107   5 382 618       0.972285
+VGG16 transfer   0.789691 0.989664 0.878440  0.793616  0.828479 0.957482 129 102   4 383 618       0.982823
+XAI model selected using validation: VGG16 transfer

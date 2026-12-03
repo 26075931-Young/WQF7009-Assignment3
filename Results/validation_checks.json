@@ -1,0 +1,10 @@
+{
+  "split_hash_and_inferred_group_separation": true,
+  "Pixel logistic_maximum_probability_difference": 2.974472046446408e-08,
+  "Small CNN_maximum_probability_difference": 2.9800415024539006e-08,
+  "VGG16 transfer_maximum_probability_difference": 2.9731750506023502e-08,
+  "fresh_gradcam_max_difference_vs_captum": 0.0,
+  "fresh_lime_max_coefficient_difference_vs_saved": 0.0,
+  "fresh_lime_max_difference_vs_official": 1.7695128917694092e-08,
+  "all_checks_passed": true
+}

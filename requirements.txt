@@ -1,0 +1,15 @@
+numpy
+pandas
+Pillow
+torch
+torchvision
+scikit-learn
+scipy
+matplotlib
+joblib
+lime==0.2.0.1
+captum
+nbformat
+nbclient
+ipykernel
+notebook

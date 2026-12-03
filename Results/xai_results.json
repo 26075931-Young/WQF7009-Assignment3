@@ -1,0 +1,274 @@
+{
+  "selected_model": "VGG16 transfer",
+  "checkpoint": "vgg16_transfer.pt",
+  "cases": [
+    {
+      "path": "data/test/NORMAL/IM-0003-0001.jpeg",
+      "image_id": "IM-0003-0001.jpeg",
+      "label": 0,
+      "source_split": "test",
+      "patient_key": "normal_IM-0003",
+      "pixel_sha256": "13ef0dd9a8684d12e902904f86c04cc86ba0d4d45d025b50409b105a4cb13dec",
+      "width": 2111,
+      "height": 1509,
+      "split": "test",
+      "p_pneumonia": 0.47269377,
+      "predicted": 0,
+      "outcome": "TN",
+      "case_id": "C1",
+      "explained_class": 0,
+      "activation_shape": [
+        1,
+        512,
+        10,
+        10
+      ],
+      "gradcam_seconds": 0.037238121032714844,
+      "lime": {
+        "weighted_r2": 0.25779688358306885,
+        "original_target_probability": 0.5273061394691467,
+        "surrogate_original_probability": 0.17989227490033954,
+        "intercept": -0.08846190571784973,
+        "baseline_gray": 0.5587578415870667,
+        "seconds": 24.3040509223938,
+        "seed": 2026,
+        "samples": 512,
+        "official_lime_coefficient_max_error": 1.7695128917694092e-08
+      },
+      "repeat_lime": {
+        "weighted_r2": 0.305503249168396,
+        "original_target_probability": 0.5273061394691467,
+        "surrogate_original_probability": 0.16922804327623453,
+        "intercept": -0.0763310045003891,
+        "baseline_gray": 0.5587578415870667,
+        "seconds": 18.653395891189575,
+        "seed": 2027,
+        "samples": 512,
+        "official_lime_coefficient_max_error": 1.3969838619232178e-08
+      },
+      "lime_repeat_spearman": 0.42806776556776555,
+      "map_spearman": 0.14054424177305097,
+      "gradcam_occlusion": {
+        "target_drop": 0.5225921273231506,
+        "random_drop_mean": 0.38123708963394165,
+        "random_drop_std": 0.1833152323961258
+      },
+      "lime_occlusion": {
+        "target_drop": 0.5258033871650696,
+        "random_drop_mean": 0.38123708963394165,
+        "random_drop_std": 0.1833152323961258
+      },
+      "gradcam_all_zero": false
+    },
+    {
+      "path": "data/test/PNEUMONIA/person100_bacteria_475.jpeg",
+      "image_id": "person100_bacteria_475.jpeg",
+      "label": 1,
+      "source_split": "test",
+      "patient_key": "pneumonia_person100",
+      "pixel_sha256": "f883f325999f0b4ec7d9d354c0d09916deef4edba690b18bbf2077011b0d4a76",
+      "width": 1106,
+      "height": 762,
+      "split": "test",
+      "p_pneumonia": 0.99624485,
+      "predicted": 1,
+      "outcome": "TP",
+      "case_id": "C2",
+      "explained_class": 1,
+      "activation_shape": [
+        1,
+        512,
+        10,
+        10
+      ],
+      "gradcam_seconds": 0.052556514739990234,
+      "lime": {
+        "weighted_r2": 0.21310514211654663,
+        "original_target_probability": 0.9962448477745056,
+        "surrogate_original_probability": 0.9841956229247444,
+        "intercept": 0.9848365783691406,
+        "baseline_gray": 0.43363991379737854,
+        "seconds": 16.943297624588013,
+        "seed": 2026,
+        "samples": 512,
+        "official_lime_coefficient_max_error": 8.847564458847046e-09
+      },
+      "repeat_lime": {
+        "weighted_r2": 0.25283515453338623,
+        "original_target_probability": 0.9962448477745056,
+        "surrogate_original_probability": 0.9906794388152775,
+        "intercept": 0.9837257266044617,
+        "baseline_gray": 0.43363991379737854,
+        "seconds": 15.503626585006714,
+        "seed": 2027,
+        "samples": 512,
+        "official_lime_coefficient_max_error": 3.958120942115784e-09
+      },
+      "lime_repeat_spearman": 0.31675824175824174,
+      "map_spearman": 0.1881410256410256,
+      "gradcam_occlusion": {
+        "target_drop": 0.00450742244720459,
+        "random_drop_mean": 0.005727040581405163,
+        "random_drop_std": 0.01782289519906044
+      },
+      "lime_occlusion": {
+        "target_drop": -0.0007213354110717773,
+        "random_drop_mean": 0.005727040581405163,
+        "random_drop_std": 0.01782289519906044
+      },
+      "gradcam_all_zero": false
+    },
+    {
+      "path": "data/test/NORMAL/IM-0001-0001.jpeg",
+      "image_id": "IM-0001-0001.jpeg",
+      "label": 0,
+      "source_split": "test",
+      "patient_key": "normal_IM-0001",
+      "pixel_sha256": "2a761c2e99b8ad3a5c8ed2b1cd5c937424c09992c89453462bb0e93368f3820a",
+      "width": 1857,
+      "height": 1317,
+      "split": "test",
+      "p_pneumonia": 0.9432507,
+      "predicted": 1,
+      "outcome": "FP",
+      "case_id": "C3",
+      "explained_class": 1,
+      "activation_shape": [
+        1,
+        512,
+        10,
+        10
+      ],
+      "gradcam_seconds": 0.03250908851623535,
+      "lime": {
+        "weighted_r2": 0.2509901523590088,
+        "original_target_probability": 0.9432507157325745,
+        "surrogate_original_probability": 0.9540400570986094,
+        "intercept": 0.9742617011070251,
+        "baseline_gray": 0.5138397812843323,
+        "seconds": 14.392157793045044,
+        "seed": 2026,
+        "samples": 512,
+        "official_lime_coefficient_max_error": 1.6763806343078613e-08
+      },
+      "repeat_lime": {
+        "weighted_r2": 0.31504642963409424,
+        "original_target_probability": 0.9432507157325745,
+        "surrogate_original_probability": 0.9823045991797699,
+        "intercept": 0.9411361217498779,
+        "baseline_gray": 0.5138397812843323,
+        "seconds": 15.018814086914062,
+        "seed": 2027,
+        "samples": 512,
+        "official_lime_coefficient_max_error": 1.6763806343078613e-08
+      },
+      "lime_repeat_spearman": 0.5468406593406593,
+      "map_spearman": 0.2445540814501048,
+      "gradcam_occlusion": {
+        "target_drop": 0.19409596920013428,
+        "random_drop_mean": -0.043390173465013504,
+        "random_drop_std": 0.019392620772123337
+      },
+      "lime_occlusion": {
+        "target_drop": 0.3752670884132385,
+        "random_drop_mean": -0.043390173465013504,
+        "random_drop_std": 0.019392620772123337
+      },
+      "gradcam_all_zero": false
+    },
+    {
+      "path": "data/test/PNEUMONIA/person138_bacteria_658.jpeg",
+      "image_id": "person138_bacteria_658.jpeg",
+      "label": 1,
+      "source_split": "test",
+      "patient_key": "pneumonia_person138",
+      "pixel_sha256": "4e32bcd2e8402de8177092444ea84ffb0732e95fc50bd59b2a41c24dbf0775b6",
+      "width": 1200,
+      "height": 944,
+      "split": "test",
+      "p_pneumonia": 0.2266404,
+      "predicted": 0,
+      "outcome": "FN",
+      "case_id": "C4",
+      "explained_class": 0,
+      "activation_shape": [
+        1,
+        512,
+        10,
+        10
+      ],
+      "gradcam_seconds": 0.03207039833068848,
+      "lime": {
+        "weighted_r2": 0.24247020483016968,
+        "original_target_probability": 0.7733595371246338,
+        "surrogate_original_probability": 0.21600063490768662,
+        "intercept": -0.14859822392463684,
+        "baseline_gray": 0.48953720927238464,
+        "seconds": 14.649720907211304,
+        "seed": 2026,
+        "samples": 512,
+        "official_lime_coefficient_max_error": 2.1420419216156006e-08
+      },
+      "repeat_lime": {
+        "weighted_r2": 0.2748534679412842,
+        "original_target_probability": 0.7733595371246338,
+        "surrogate_original_probability": 0.20512108520051697,
+        "intercept": -0.13304004073143005,
+        "baseline_gray": 0.48953720927238464,
+        "seconds": 14.654831409454346,
+        "seed": 2027,
+        "samples": 512,
+        "official_lime_coefficient_max_error": 1.1175870895385742e-08
+      },
+      "lime_repeat_spearman": 0.5574633699633699,
+      "map_spearman": 0.163915990525857,
+      "gradcam_occlusion": {
+        "target_drop": 0.749131441116333,
+        "random_drop_mean": 0.7434663772583008,
+        "random_drop_std": 0.041461601853370667
+      },
+      "lime_occlusion": {
+        "target_drop": 0.7709746956825256,
+        "random_drop_mean": 0.7434663772583008,
+        "random_drop_std": 0.041461601853370667
+      },
+      "gradcam_all_zero": false
+    }
+  ],
+  "gradcam_validation": {
+    "captum_max_absolute_difference": 0.0,
+    "passed": true
+  },
+  "audit": {
+    "n": 24,
+    "mean_top_drop": 0.3024771362543106,
+    "mean_random_drop": 0.21752420269278142,
+    "all_zero_count": 0
+  },
+  "case_rule": "First alphabetical image within TN, TP, FP and FN if available",
+  "lime_settings": {
+    "grid": [
+      8,
+      8
+    ],
+    "perturbations": 512,
+    "kernel": "sqrt(exp(-cosine_distance^2/0.25^2))",
+    "ridge_alpha": 1,
+    "baseline": "per-image grayscale mean",
+    "seeds": [
+      2026,
+      2027
+    ]
+  },
+  "occlusion_settings": {
+    "grid": [
+      8,
+      8
+    ],
+    "removed_cells": 13,
+    "fraction": 0.203125,
+    "random_repeats": 10,
+    "baseline": "per-image grayscale mean",
+    "score": "predicted-class probability"
+  }
+}
